@@ -8,6 +8,10 @@ name: canonical-livepatch-server
 display-name: Canonical Livepatch Server
 summary: Canonical Livepatch Server
 description: |
+  Deprecated: this charm has moved to the legacy track on Charmhub. Use the
+  new Canonical Livepatch operators at
+  https://github.com/canonical/livepatch-server-operators instead.
+
   The purpose of the Livepatch Server is to pull in patch updates from
   Canonical and allow more fine-grained control of patch rollout to the 
   machines running on your infrastructure.

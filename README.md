@@ -4,9 +4,11 @@
 [![Release](https://github.com/canonical/livepatch-machine-charm/actions/workflows/publish_charm.yaml/badge.svg)](https://github.com/canonical/livepatch-machine-charm/actions/workflows/publish_charm.yaml)
 [![Tests](https://github.com/canonical/livepatch-machine-charm/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/canonical/livepatch-machine-charm/actions/workflows/test.yaml?query=branch%3Amain)
 
+> **Deprecated:** This charm has been moved to the [legacy track on Charmhub](https://charmhub.io/canonical-livepatch-server?channel=legacy). Use the [new Canonical Livepatch operators](https://github.com/canonical/livepatch-server-operators) instead. See the [announcement](https://discourse.ubuntu.com/t/new-canonical-livepatch-machine-and-kubernetes-charms/89895).
+
 ## Description
 
-The Livepatch machine charm is the easiest and the recommended way to deploy the Livepatch server. This charm installs and configures the Livepatch server, which serves Livepatch-es and metadata attached to them to the clients. Canonical Livepatch patches high and critical linux kernel vulnerabilities, removing the immediate need to reboot to upgrade the kernel, instead allowing the downtime to be scheduled. It is a part of the Ubuntu Pro offering.
+The Livepatch machine charm installs and configures the Livepatch server, which serves Livepatch-es and metadata attached to them to the clients. Canonical Livepatch patches high and critical linux kernel vulnerabilities, removing the immediate need to reboot to upgrade the kernel, instead allowing the downtime to be scheduled. It is a part of the Ubuntu Pro offering.
 
 ⚠️ For users who want to deploy an entire Livepatch on-prem server (including its dependencies), it is recommended to use the `machine/stable` channel of the [bundle](https://charmhub.io/canonical-livepatch-onprem?channel=machine/stable) made for this purpose. For more detailed steps on using the bundle, please see the [tutorials](https://ubuntu.com/security/livepatch/docs/livepatch_on_prem/tutorial) on the Livepatch website.
 
